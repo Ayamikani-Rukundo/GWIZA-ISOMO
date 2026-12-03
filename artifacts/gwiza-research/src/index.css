@@ -889,3 +889,90 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   .response-detail-title { align-items:flex-start; }
   .response-row-actions { align-items:flex-start; flex-direction:column; }
 }
+
+/* Public references */
+.references-page { min-height:100dvh; background:#f7f6ef; color:#29483b; }
+.references-topnav { display:flex; }
+.references-home-link { display:none; }
+.references-main { max-width:1100px; margin:0 auto; padding:14px 6.5% 0; }
+.references-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:13px; }
+.references-heading h1 { margin:0; color:#234638; font-size:clamp(29px,4vw,37px); font-weight:500; line-height:1.1; }
+.references-heading > span { flex:none; padding:6px 10px; border:1px solid #dfe4db; border-radius:20px; background:#fffef9; color:#68796e; font-size:10px; font-weight:600; }
+.references-tools { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.references-search { display:flex; align-items:center; gap:10px; width:min(100%,400px); min-height:43px; padding:0 12px; border:1px solid #dfe4db; border-radius:5px; background:#fffef9; color:#819187; }
+.references-search:focus-within { border-color:#84a18b; box-shadow:0 0 0 3px rgba(89,127,99,.1); }
+.references-search input { width:100%; min-width:0; border:0; outline:0; background:transparent; color:#355443; font:12px var(--app-font-sans); }
+.references-search input::placeholder { color:#98a299; }
+.references-search button { flex:none; padding:4px 0 4px 7px; border:0; background:transparent; color:#477052; cursor:pointer; font:600 10px var(--app-font-sans); }
+.references-result-count { flex:none; color:#849087; font-size:10px; }
+.reference-filters { display:flex; gap:7px; margin:11px 0 24px; padding:2px 0 7px; overflow-x:auto; scrollbar-width:thin; scrollbar-color:#ccd8cc transparent; }
+.reference-filters button { display:inline-flex; flex:none; align-items:center; gap:8px; min-height:33px; padding:0 11px; border:1px solid #dfe5dc; border-radius:20px; background:#fbfaf5; color:#697970; cursor:pointer; font:500 10px var(--app-font-sans); white-space:nowrap; }
+.reference-filters button:hover { border-color:#a9bcaa; color:#315b43; }
+.reference-filters button.active { border-color:#39664c; background:#315b45; color:#fffdf6; }
+.reference-filters button span { color:inherit; opacity:.72; font-size:9px; }
+.reference-filters button[data-group]::before { width:7px; height:7px; border-radius:50%; background:var(--category-accent); content:''; }
+.reference-filters button.active::before { background:#fffdf6; }
+.reference-filters button[data-group="adolescent-wellbeing"] { --category-accent:#b35f50; }
+.reference-filters button[data-group="schools"] { --category-accent:#398078; }
+.reference-filters button[data-group="help-seeking"] { --category-accent:#a4772e; }
+.reference-filters button[data-group="rwanda"] { --category-accent:#5575a8; }
+.reference-filters button[data-group="safe-practice"] { --category-accent:#80669a; }
+.reference-group { margin:0 0 39px; scroll-margin-top:24px; }
+.reference-group-heading { display:grid; grid-template-columns:1fr; align-items:end; gap:20px; margin-bottom:13px; padding-bottom:10px; border-bottom:1px solid #dfe4dc; }
+.reference-group-heading .section-index { color:var(--reference-accent); font-size:9px; letter-spacing:.12em; }
+.reference-group-heading h2 { margin:8px 0 0; color:#264a3a; font-size:clamp(26px,3vw,34px); font-weight:500; line-height:1.1; }
+.reference-group[data-group="adolescent-wellbeing"] { --reference-accent:#a95043; --reference-soft:#f7e9e5; --reference-border:#e9ccc4; }
+.reference-group[data-group="schools"] { --reference-accent:#31776f; --reference-soft:#e5f1ee; --reference-border:#c9e0db; }
+.reference-group[data-group="help-seeking"] { --reference-accent:#986c25; --reference-soft:#f5efdf; --reference-border:#e7d9b8; }
+.reference-group[data-group="rwanda"] { --reference-accent:#4d699d; --reference-soft:#e9edf6; --reference-border:#d0d9eb; }
+.reference-group[data-group="safe-practice"] { --reference-accent:#755b91; --reference-soft:#eee9f4; --reference-border:#d9cfe6; }
+.reference-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:0; padding:0; list-style:none; }
+.reference-card { display:grid; grid-template-columns:31px minmax(0,1fr); gap:12px; min-width:0; padding:15px 15px 14px 13px; border:1px solid #e2e5dc; border-left:3px solid var(--reference-border); border-radius:6px; background:#fffef9; transition:border-color .16s ease, transform .16s ease; }
+.reference-card:hover { border-color:var(--reference-accent); transform:translateY(-1px); }
+.reference-number { padding-top:2px; color:var(--reference-accent); font:500 11px var(--app-font-serif); }
+.reference-card-content { min-width:0; }
+.reference-type { display:inline-flex; align-items:center; min-height:20px; padding:0 7px; border-radius:20px; background:var(--reference-soft); color:var(--reference-accent); font-size:8px; font-weight:700; letter-spacing:.035em; }
+.reference-citation { margin:9px 0 7px; color:#56675c; font-size:11px; line-height:1.65; overflow-wrap:anywhere; }
+.reference-citation strong { color:#344f3e; font-weight:700; }
+.reference-citation a { display:inline; color:var(--reference-accent); font-weight:700; text-decoration-color:var(--reference-border); text-decoration-thickness:1px; text-underline-offset:3px; }
+.reference-citation a:hover { color:#263f33; text-decoration-color:var(--reference-accent); }
+.reference-citation a svg { display:inline; margin-left:3px; vertical-align:-2px; }
+.reference-citation em { color:#718076; font-size:10px; }
+.reference-note { margin:0; color:#7b887e; font-size:10px; line-height:1.55; }
+.reference-open-link { display:inline-flex; align-items:center; gap:4px; margin-top:8px; color:#56755d; font-size:9px; font-weight:700; text-decoration:none; }
+.reference-open-link:hover { color:#264b37; text-decoration:underline; text-underline-offset:3px; }
+.references-empty { display:flex; align-items:center; flex-direction:column; padding:44px 20px 60px; color:#829087; text-align:center; }
+.references-empty > svg { color:#739078; }
+.references-empty h2 { margin:12px 0 3px; color:#345441; font-size:26px; font-weight:500; }
+.references-empty p { margin:0; font-size:11px; }
+.references-empty button { margin-top:16px; padding:9px 13px; border:1px solid #dce4da; border-radius:5px; background:#fffef9; color:#41644a; cursor:pointer; font:600 10px var(--app-font-sans); }
+.references-footer { display:flex; align-items:center; gap:18px; min-height:84px; border-top:1px solid #e1e4dc; }
+.references-footer > p { flex:1; margin:0; color:#849087; font-size:10px; }
+.references-footer-link { display:inline-flex; align-items:center; gap:6px; color:#52715b; font-size:10px; font-weight:600; text-decoration:none; }
+.references-footer-link:hover { color:#244836; }
+
+@media (max-width: 760px) {
+  .references-main { padding:0 22px; }
+  .references-tools { align-items:stretch; flex-direction:column; gap:9px; }
+  .references-search { width:100%; min-height:45px; }
+  .references-result-count { align-self:flex-end; }
+  .reference-filters { margin:11px -22px 21px; padding:2px 22px 7px; }
+  .reference-group { margin-bottom:32px; }
+  .reference-group-heading { margin-bottom:11px; padding-bottom:9px; }
+  .reference-list { grid-template-columns:1fr; gap:8px; }
+  .reference-card { grid-template-columns:27px minmax(0,1fr); gap:9px; padding:13px 12px 12px 11px; }
+  .reference-citation { font-size:11px; line-height:1.7; }
+  .references-footer { align-items:flex-start; flex-direction:column; gap:10px; padding:19px 0 24px; }
+}
+@media (max-width: 640px) {
+  .references-topnav { display:none; }
+  .references-home-link { display:inline-flex; align-items:center; gap:6px; color:#557361; font-size:10px; font-weight:600; text-decoration:none; }
+  .references-main { padding:10px 19px 0; }
+  .references-heading { margin-bottom:10px; }
+  .references-heading h1 { font-size:31px; }
+  .reference-filters { margin-right:-19px; margin-left:-19px; padding-right:19px; padding-left:19px; }
+  .reference-group-heading h2 { margin-top:6px; font-size:25px; }
+  .reference-card { border-radius:5px; }
+  .reference-number { font-size:10px; }
+  .reference-note { font-size:9px; }
+}
